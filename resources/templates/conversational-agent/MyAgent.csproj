@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="XiansAi.Lib" Version="*" />
+    <PackageReference Include="DotNetEnv" Version="*" />
+  </ItemGroup>
+
+  <!-- Embed flow source files so the Xians portal can visualize the flow logic -->
+  <ItemGroup>
+    <EmbeddedResource Include="Flows\ConversationalBot.cs">
+      <LogicalName>%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <!-- Add additional flow files here as you create them -->
+  </ItemGroup>
+
+</Project>

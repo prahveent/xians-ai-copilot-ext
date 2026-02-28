@@ -1,0 +1,98 @@
+{
+  "name": "xians-sdk-ext",
+  "displayName": "XiansAI SDK",
+  "description": "Browse and download XiansAI SDK Copilot instructions, prompt files, and coding guidelines into your workspace.",
+  "version": "0.1.0",
+  "publisher": "xiansai",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other", "Snippets"],
+  "keywords": ["xians", "ai agent", "copilot", "instructions", "prompts"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/XiansAiPlatform/xians-sdk-ext"
+  },
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "xiansSdk",
+          "title": "XiansAI SDK",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "xiansSdk": [
+        {
+          "id": "xiansSdkFiles",
+          "name": "SDK Files",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "xiansSdk.downloadFile",
+        "title": "Download File to Workspace",
+        "icon": "$(cloud-download)"
+      },
+      {
+        "command": "xiansSdk.downloadAll",
+        "title": "Download All Files to Workspace",
+        "icon": "$(cloud-download)"
+      },
+      {
+        "command": "xiansSdk.previewFile",
+        "title": "Preview File",
+        "icon": "$(open-preview)"
+      },
+      {
+        "command": "xiansSdk.refreshView",
+        "title": "Refresh",
+        "icon": "$(refresh)"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "xiansSdk.downloadAll",
+          "when": "view == xiansSdkFiles",
+          "group": "navigation@1"
+        },
+        {
+          "command": "xiansSdk.refreshView",
+          "when": "view == xiansSdkFiles",
+          "group": "navigation@2"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "xiansSdk.previewFile",
+          "when": "view == xiansSdkFiles && viewItem == file",
+          "group": "inline@1"
+        },
+        {
+          "command": "xiansSdk.downloadFile",
+          "when": "view == xiansSdkFiles && viewItem == file",
+          "group": "inline@2"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "npx @vscode/vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.0",
+    "@vscode/vsce": "^2.24.0"
+  }
+}
