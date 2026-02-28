@@ -1,5 +1,5 @@
 {
-  "name": "xians-sdk-ext",
+  "name": "xians-ai-copilot-ext",
   "displayName": "XiansAI SDK",
   "description": "Browse and download XiansAI SDK Copilot instructions, prompt files, and coding guidelines into your workspace.",
   "version": "0.1.0",
@@ -11,7 +11,7 @@
   "keywords": ["xians", "ai agent", "copilot", "instructions", "prompts"],
   "repository": {
     "type": "git",
-    "url": "https://github.com/XiansAiPlatform/xians-sdk-ext"
+    "url": "https://github.com/prahveent/xians-ai-copilot-ext"
   },
   "activationEvents": [],
   "main": "./out/extension.js",
