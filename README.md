@@ -1,4 +1,4 @@
-# XiansAI SDK Extension (`xians-sdk-ext`)
+# XiansAI SDK Extension (`xians-ai-copilot-ext`)
 
 A VS Code extension that lets you browse and download XiansAI SDK files — Copilot instructions, prompt files, coding guidelines, and project templates — directly into your workspace.
 
@@ -23,7 +23,7 @@ A VS Code extension that lets you browse and download XiansAI SDK files — Copi
 ### Install dependencies
 
 ```bash
-cd xians-sdk-ext
+cd xians-ai-copilot-ext
 npm install
 ```
 
@@ -77,7 +77,7 @@ npm run watch
 
 ### 3. Run and test in VS Code
 
-Press **F5** in VS Code (with the `xians-sdk-ext` folder open). This opens an **Extension Development Host** window with your local build loaded.
+Press **F5** in VS Code (with the `xians-ai-copilot-ext` folder open). This opens an **Extension Development Host** window with your local build loaded.
 
 Test the sidebar panel, preview, and download commands in the host window.
 
@@ -91,7 +91,7 @@ Run the package command to produce an installable `.vsix` file:
 npx @vscode/vsce package
 ```
 
-This outputs `xians-sdk-ext-<version>.vsix` in the project root.
+This outputs `xians-ai-copilot-ext-<version>.vsix` in the project root.
 
 > The version is taken from the `version` field in `package.json`. Bump it before releasing.
 
@@ -106,7 +106,7 @@ This outputs `xians-sdk-ext-<version>.vsix` in the project root.
 
 Or from the terminal:
 ```bash
-code --install-extension xians-sdk-ext-0.1.0.vsix
+code --install-extension xians-ai-copilot-ext-0.1.0.vsix
 ```
 
 **VS Code Insiders** — via the Command Palette:
@@ -116,7 +116,7 @@ code --install-extension xians-sdk-ext-0.1.0.vsix
 
 Or from the terminal:
 ```bash
-code-insiders --install-extension xians-sdk-ext-0.1.0.vsix
+code-insiders --install-extension xians-ai-copilot-ext-0.1.0.vsix
 ```
 
 The same `.vsix` file works for both VS Code stable and VS Code Insiders.
@@ -140,7 +140,7 @@ The same `.vsix` file works for both VS Code stable and VS Code Insiders.
 ## Project Structure
 
 ```
-xians-sdk-ext/
+xians-ai-copilot-ext/
 ├─ src/
 │  ├─ extension.ts          # Activation, commands, download logic
 │  └─ treeProvider.ts       # Sidebar tree data provider & file catalog
